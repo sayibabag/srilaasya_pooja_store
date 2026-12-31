@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#6b1d2a">
+<title>Sri Laasya Pooja Store | Pooja Essentials Delivered</title>
+<style>
+:root{--maroon:#6b1d2a;--deep:#43121b;--gold:#d6a84f;--cream:#fffaf1;--ink:#292321;--muted:#766b65;--line:#eadfce;--green:#187a48}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.5}
+a{color:inherit}.topbar{background:var(--deep);color:#fff;text-align:center;padding:8px 16px;font-size:13px;letter-spacing:.2px}
+header{background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 12px #32120d12}
+.nav{max-width:1160px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.brandmark{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--maroon);color:#f7d58b;font-size:25px;border:2px solid var(--gold)}
+.brand strong{display:block;color:var(--maroon);font-family:Georgia,serif;font-size:19px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:1.2px;text-transform:uppercase}
+nav{display:flex;gap:24px;align-items:center}nav a{text-decoration:none;font-size:14px;font-weight:600}nav a:hover{color:var(--maroon)}
+.btn{border:0;border-radius:8px;padding:12px 17px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:14px}
+.btn-primary{background:var(--maroon);color:white}.btn-primary:hover{background:var(--deep)}.btn-gold{background:var(--gold);color:#2e1b0b}.btn-outline{background:#fff;border:1px solid var(--line);color:var(--maroon)}
+.hero{background:linear-gradient(110deg,#48131f 0%,#742b34 55%,#a05a42 100%);color:white;overflow:hidden}
+.hero-inner{max-width:1160px;margin:auto;padding:68px 22px 72px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:32px}
+.eyebrow{color:#f4d28b;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(38px,5vw,59px);line-height:1.08;margin:12px 0 18px;max-width:650px}
+.hero p{color:#f8e9dc;max-width:570px;font-size:17px;margin:0 0 26px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{min-height:270px;border:1px solid #e9c77b88;border-radius:22px;background:radial-gradient(circle at 50% 42%,#f6d78d 0 8%,#b76a37 9% 18%,#6e2730 19% 45%,#45141d 70%);display:grid;place-items:center;position:relative;box-shadow:0 20px 45px #210b1640}
+.hero-art span{font-size:100px;filter:drop-shadow(0 8px 8px #240d18)}.hero-art:after{content:"";position:absolute;inset:16px;border:1px solid #eacb83aa;border-radius:15px}
+.trust{display:flex;justify-content:center;gap:45px;flex-wrap:wrap;background:#fff;padding:17px 20px;border-bottom:1px solid var(--line);font-size:13px;font-weight:700;color:#5b4b40}
+main{max-width:1160px;margin:auto;padding:55px 22px}.section-head{text-align:center;margin-bottom:28px}.section-head .eyebrow{color:var(--maroon)}h2{font-family:Georgia,serif;color:var(--maroon);font-size:34px;margin:6px 0}.section-head p{color:var(--muted);margin:0}
+.category-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:25px 0 48px}
+.category{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 14px;text-align:center}.category .emoji{font-size:31px}.category strong{display:block;margin-top:8px;font-size:14px}
+.order-panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:26px;box-shadow:0 8px 25px #4a231008}
+.order-panel h3{font-family:Georgia,serif;color:var(--maroon);font-size:23px;margin:0 0 8px}.order-panel p{color:var(--muted);font-size:14px;margin:0 0 17px}
+.upload-box{border:2px dashed #d8bca0;background:#fffaf5;border-radius:12px;padding:22px;text-align:center}
+.upload-box .emoji{font-size:36px}.upload-box strong{display:block;margin:6px 0}.upload-box small{display:block;color:var(--muted);font-size:12px;margin-top:8px}
+input,textarea,select{width:100%;padding:12px 13px;border:1px solid #d9cec0;border-radius:8px;background:#fff;font:inherit;font-size:14px;color:var(--ink);margin:6px 0 13px}
+input[type=file]{padding:10px;background:#fff}.field label{font-size:13px;font-weight:700;color:#51433c}
+.file-status{font-size:13px;color:var(--green);margin-top:8px;overflow-wrap:anywhere}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}.step{background:#fff;border-radius:12px;padding:18px;border:1px solid var(--line)}.step b{color:var(--maroon);display:block;margin-bottom:5px}.step p{font-size:13px;color:var(--muted);margin:0}
+.delivery{margin-top:45px;border-radius:16px;background:#f2e7d7;padding:28px;text-align:center}.delivery h3{font-family:Georgia,serif;color:var(--maroon);font-size:25px;margin:0 0 8px}.delivery p{color:#66564a;margin:0 auto;max-width:720px;font-size:14px}
+footer{background:#32121a;color:#f8e9dc;padding:35px 22px}.foot{max-width:1160px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.foot strong{font-family:Georgia,serif;font-size:20px}.foot small{color:#d9bdb3}.foot a{color:#f5d28a}
+.notice{font-size:12px;color:var(--muted);margin-top:12px}
+@media(max-width:760px){nav{display:none}.hero-inner{grid-template-columns:1fr;padding:48px 20px}.hero-art{min-height:190px}.hero-art span{font-size:75px}.category-grid{grid-template-columns:repeat(2,1fr)}.order-panel{grid-template-columns:1fr;padding:20px}.steps{grid-template-columns:1fr}.trust{gap:12px 22px}.nav{padding:11px 16px}}
+</style>
+</head>
+<body>
+<div class="topbar">🙏 Your trusted destination for pooja essentials • Order on WhatsApp • Home delivery</div>
+<header><div class="nav">
+<a class="brand" href="#"><span class="brandmark">ॐ</span><span><strong>Sri Laasya Pooja Store</strong><small>Devotion in every detail</small></span></a>
+<nav><a href="#home">Home</a><a href="#essentials">Pooja essentials</a><a href="#order">Place an order</a><a href="#delivery">Delivery</a></nav>
+<a class="btn btn-primary" href="#order">Order now</a>
+</div></header>
+<section class="hero" id="home"><div class="hero-inner">
+<div><div class="eyebrow">Everything for your divine moments</div><h1>Make every pooja special.</h1><p>Find the pooja samagri you need for daily worship, festivals, homams and special occasions. Send us your list on WhatsApp and get it delivered to your doorstep.</p><div class="hero-actions"><a class="btn btn-gold" href="#order">Send your pooja list ↗</a><a class="btn btn-outline" href="#essentials">Explore essentials</a></div></div>
+<div class="hero-art" aria-label="Traditional diya illustration"><span>🪔</span></div>
+</div></section>
+<div class="trust"><span>✦ Daily pooja essentials</span><span>✦ Festival & vratam items</span><span>✦ Convenient WhatsApp ordering</span><span>✦ Home delivery</span></div>
+<main>
+<section id="essentials"><div class="section-head"><div class="eyebrow">Shop by need</div><h2>Pooja essentials</h2><p>Share the items you need—even if they are not listed here.</p></div>
+<div class="category-grid">
+<div class="category"><div class="emoji">🪔</div><strong>Deepams & Oils</strong></div>
+<div class="category"><div class="emoji">🌼</div><strong>Flowers & Garlands</strong></div>
+<div class="category"><div class="emoji">🥥</div><strong>Naivedyam & Offerings</strong></div>
+<div class="category"><div class="emoji">📿</div><strong>Japa & Spiritual Items</strong></div>
+<div class="category"><div class="emoji">🧡</div><strong>Kumkum & Turmeric</strong></div>
+<div class="category"><div class="emoji">🌿</div><strong>Sambrani & Incense</strong></div>
+<div class="category"><div class="emoji">🛕</div><strong>Festival Pooja Kits</strong></div>
+<div class="category"><div class="emoji">📦</div><strong>Custom Pooja Lists</strong></div>
+</div></section>
+<section id="order"><div class="section-head"><div class="eyebrow">Simple and convenient</div><h2>Place your order on WhatsApp</h2><p>Upload a photo, PDF or document of your required items, or type your list below.</p></div>
+<div class="order-panel">
+<div><h3>Upload your required list</h3><p>Choose a photo, PDF, Word document or spreadsheet containing your pooja items.</p>
+<div class="upload-box"><div class="emoji">📄</div><strong>Select your pooja list</strong><input id="listFile" type="file" accept="image/*,.pdf,.doc,.docx,.xls,.xlsx,.csv,.txt"><small>Accepted: images, PDF, DOC/DOCX, XLS/XLSX, CSV and TXT</small><div id="fileStatus" class="file-status" aria-live="polite"></div></div>
+<div class="notice">Your selected file is not uploaded to this website. When WhatsApp opens, attach the file manually in the chat.</div></div>
+<div><h3>Delivery details</h3><p>Tell us where and when you would like your order delivered.</p>
+<div class="field"><label for="customer">Your name *</label><input id="customer" placeholder="Enter your name" required></div>
+<div class="field"><label for="phone">Contact number *</label><input id="phone" type="tel" placeholder="Your mobile number" required></div>
+<div class="field"><label for="address">Complete delivery address *</label><textarea id="address" rows="3" placeholder="House / flat, street, area, city, state, PIN code"></textarea></div>
+<div class="field"><label for="typedList">Items required (optional)</label><textarea id="typedList" rows="3" placeholder="Example: 2 packets kumkum, 1 litre oil, cotton wicks..."></textarea></div>
+<div class="field"><label for="date">Preferred delivery date (optional)</label><input id="date" type="date"></div>
+<button class="btn btn-primary" style="width:100%" id="sendOrder">Continue to WhatsApp ↗</button>
+<div class="notice">We will confirm item availability, total price, delivery charges and delivery timing with you.</div>
+</div></div>
+<div class="steps"><div class="step"><b>1. Share your list</b><p>Upload your list and enter your delivery details.</p></div><div class="step"><b>2. Confirm on WhatsApp</b><p>We will review your requirements and confirm the order total.</p></div><div class="step"><b>3. Receive at your doorstep</b><p>Delivery can be requested to your location, subject to serviceability confirmation.</p></div></div>
+</section>
+<section id="delivery" class="delivery"><h3>Home delivery to your location</h3><p>Need pooja samagri delivered for a festival, family function or daily worship? Share your complete address with your order. We will confirm delivery availability, charges and timing before processing it.</p></section>
+</main>
+<footer><div class="foot"><div><strong>Sri Laasya Pooja Store</strong><br><small>Devotion in every detail.</small></div><div><small>For orders and enquiries, contact us on WhatsApp.</small><br><a href="#order">Place your order →</a></div></div></footer>
+<script>
+// IMPORTANT: Replace this with the store's WhatsApp number, including country code, digits only.
+// Example for India: 919876543210
+const STORE_WHATSAPP_NUMBER = "91XXXXXXXXXX";
+const fileInput = document.getElementById("listFile");
+const fileStatus = document.getElementById("fileStatus");
+fileInput.addEventListener("change", () => {
+  const f = fileInput.files[0];
+  fileStatus.textContent = f ? "Selected: " + f.name + " (" + Math.ceil(f.size/1024) + " KB)" : "";
+});
+document.getElementById("sendOrder").addEventListener("click", () => {
+  const name = document.getElementById("customer").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const address = document.getElementById("address").value.trim();
+  const items = document.getElementById("typedList").value.trim();
+  const date = document.getElementById("date").value;
+  const file = fileInput.files[0];
+  if (!name || !phone || !address) {
+    alert("Please enter your name, contact number and complete delivery address.");
+    return;
+  }
+  if (!/^\d{10,15}$/.test(STORE_WHATSAPP_NUMBER)) {
+    alert("The store WhatsApp number has not been configured yet. Please replace STORE_WHATSAPP_NUMBER in this website with the store number, including country code.");
+    return;
+  }
+  const message = [
+    "Namaste Sri Laasya Pooja Store! 🙏",
+    "",
+    "*New Pooja Order*",
+    "Name: " + name,
+    "Contact: " + phone,
+    "Delivery address: " + address,
+    items ? "Items required: " + items : "",
+    file ? "Required list file: " + file.name : "",
+    date ? "Preferred delivery date: " + date : "",
+    "",
+    file ? "I will attach my selected list file in this WhatsApp chat." : "",
+    "Please confirm availability, total amount, delivery charges and delivery timing."
+  ].filter(Boolean).join("\n");
+  window.open("https://wa.me/" + STORE_WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
+});
+</script>
+</body>
+</html>
